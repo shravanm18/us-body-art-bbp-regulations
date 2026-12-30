@@ -1,0 +1,150 @@
+{
+  "dataset_version": "2026.12.30",
+  "data_verified_date": "2026-12-30",
+  "total_jurisdictions": 51,
+  "by_bbp_provider_category": {
+    "open_osha_statewide": {
+      "count": 9,
+      "states": [
+        "IL",
+        "IN",
+        "KY",
+        "MN",
+        "MO",
+        "NC",
+        "TX",
+        "UT",
+        "WA"
+      ]
+    },
+    "open_osha_select_counties": {
+      "count": 3,
+      "states": [
+        "AZ",
+        "CO",
+        "NV"
+      ]
+    },
+    "preapproved_or_local_approval": {
+      "count": 39,
+      "states": [
+        "AL",
+        "AK",
+        "AR",
+        "CA",
+        "CT",
+        "DE",
+        "DC",
+        "FL",
+        "GA",
+        "HI",
+        "ID",
+        "IA",
+        "KS",
+        "LA",
+        "ME",
+        "MD",
+        "MA",
+        "MI",
+        "MS",
+        "MT",
+        "NE",
+        "NH",
+        "NJ",
+        "NM",
+        "NY",
+        "ND",
+        "OH",
+        "OK",
+        "OR",
+        "PA",
+        "RI",
+        "SC",
+        "SD",
+        "TN",
+        "VT",
+        "VA",
+        "WV",
+        "WI",
+        "WY"
+      ]
+    }
+  },
+  "by_licensing_model": {
+    "ARTIST_PERMIT_LOCAL": {
+      "label": "Local Artist + Studio Permit",
+      "count": 11,
+      "states": [
+        "AL",
+        "CA",
+        "GA",
+        "IN",
+        "KY",
+        "MA",
+        "NJ",
+        "NC",
+        "ND",
+        "UT",
+        "WV"
+      ]
+    },
+    "ARTIST_AND_STUDIO": {
+      "label": "Artist + Studio License",
+      "count": 24,
+      "states": [
+        "AK",
+        "AR",
+        "CT",
+        "DC",
+        "FL",
+        "HI",
+        "IA",
+        "KS",
+        "LA",
+        "ME",
+        "MN",
+        "MS",
+        "MO",
+        "NE",
+        "NH",
+        "NM",
+        "OK",
+        "OR",
+        "RI",
+        "TN",
+        "VT",
+        "VA",
+        "WA",
+        "WI"
+      ]
+    },
+    "LOCAL_COUNTY_OR_CITY": {
+      "label": "Local Health Permits",
+      "count": 9,
+      "states": [
+        "AZ",
+        "CO",
+        "ID",
+        "MD",
+        "NV",
+        "NY",
+        "PA",
+        "SD",
+        "WY"
+      ]
+    },
+    "STUDIO_ONLY_STATE": {
+      "label": "Studio License (State)",
+      "count": 7,
+      "states": [
+        "DE",
+        "IL",
+        "MI",
+        "MT",
+        "OH",
+        "SC",
+        "TX"
+      ]
+    }
+  }
+}

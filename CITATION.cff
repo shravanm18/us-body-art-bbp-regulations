@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset or charts, please cite it using the metadata below."
+title: "U.S. Body Art Bloodborne Pathogens & Licensing Regulations (50 States + DC, 2026)"
+type: dataset
+authors:
+  - name: "101Cert Compliance Research Team"
+    website: "https://101cert.com"
+version: "2026.12.30"
+date-released: "2026-12-30"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/shravanm18/us-body-art-bbp-regulations"
+url: "https://101cert.com/tools/body-art-legality-checker"
+keywords:
+  - bloodborne pathogens
+  - OSHA 1910.1030
+  - tattoo licensing
+  - body piercing
+  - permanent makeup
+  - public health regulations
+  - united states
+abstract: >
+  Open CC BY 4.0 dataset compiling public statutory and health-department
+  requirements for tattooing, body piercing, and permanent makeup (PMU /
+  microblading) bloodborne pathogens training and licensing models across all
+  50 U.S. states and the District of Columbia, paired with primary .gov source
+  URLs verified as of December 30, 2026.
