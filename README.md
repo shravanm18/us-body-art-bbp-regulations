@@ -29,13 +29,13 @@ An open, CC BY 4.0 dataset compiling public statutory and health-department rule
 
 ---
 
-## Charts (CC BY 4.0, Logo-Free)
+## Charts (CC BY 4.0)
 
 ![U.S. Body Art Bloodborne Pathogens Provider Rules (50 States + DC, 2026)](./charts/us_body_art_bbp_provider_rules_2026.png)
 
 ![How U.S. States & DC License Body Art Practitioners and Studios (2026)](./charts/us_body_art_licensing_models_2026.png)
 
-Both charts are reproducible via [`scripts/generate_charts.py`](./scripts/generate_charts.py) and contain no commercial logos for open educational and Wikimedia Commons reuse.
+All charts are reproducible via [`scripts/generate_charts.py`](./scripts/generate_charts.py). Primary charts in `charts/` include the 101Cert mark for web and press reuse; clean, logo-free editions for Wikipedia and Wikimedia Commons reuse live in [`charts/wikimedia/`](./charts/wikimedia/) ([`us_body_art_bbp_provider_rules_2026.png`](./charts/wikimedia/us_body_art_bbp_provider_rules_2026.png) · [`us_body_art_licensing_models_2026.png`](./charts/wikimedia/us_body_art_licensing_models_2026.png)).
 
 ---
 

@@ -1,17 +1,22 @@
 #!/usr/bin/env python3
 """
-Generate clean, logo-free, Wikimedia-Commons-ready CC BY 4.0 charts from
-data/summary_stats.json (2400x1500 px at 200 DPI).
+Generate CC BY 4.0 charts from data/summary_stats.json (2400x1500 px at 200 DPI):
+- Branded 101Cert editions saved in charts/
+- Clean, logo-free Wikimedia Commons editions saved in charts/wikimedia/
 """
 import json
 from pathlib import Path
 import matplotlib.pyplot as plt
+import matplotlib.image as mpimg
 import matplotlib as mpl
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 STATS_PATH = REPO_ROOT / "data" / "summary_stats.json"
 CHARTS_DIR = REPO_ROOT / "charts"
+WIKIMEDIA_DIR = CHARTS_DIR / "wikimedia"
+LOGO_PATH = REPO_ROOT / "assets" / "101cert-wordmark.png"
 CHARTS_DIR.mkdir(parents=True, exist_ok=True)
+WIKIMEDIA_DIR.mkdir(parents=True, exist_ok=True)
 
 mpl.rcParams["font.family"] = "DejaVu Sans"
 mpl.rcParams["axes.unicode_minus"] = False
@@ -26,7 +31,30 @@ SLATE = "#475569"
 AMBER = "#B45309"
 
 
-def save_provider_rules_chart(stats: dict) -> Path:
+def add_footer_and_brand(fig: plt.Figure, branded: bool) -> None:
+    if branded:
+        fig.text(
+            0.045,
+            0.032,
+            "Source: 101Cert (101cert.com) · Verified Dec 30, 2026 against state statutes & .gov portals · CC BY 4.0",
+            fontsize=9.2,
+            color=MUTED,
+        )
+        logo_img = mpimg.imread(LOGO_PATH)
+        logo_ax = fig.add_axes([0.815, 0.015, 0.135, 0.062])
+        logo_ax.imshow(logo_img, aspect="equal")
+        logo_ax.axis("off")
+    else:
+        fig.text(
+            0.045,
+            0.032,
+            "Data verified Dec 30, 2026 against official state statutes & health department portals. License: CC BY 4.0 (logo-free edition).",
+            fontsize=9.2,
+            color=MUTED,
+        )
+
+
+def save_provider_rules_chart(stats: dict, branded: bool = True) -> Path:
     buckets = stats["by_bbp_provider_category"]
     total = stats["total_jurisdictions"]
 
@@ -131,22 +159,17 @@ def save_provider_rules_chart(stats: dict) -> Path:
     )
     ax.set_xlabel("Number of Jurisdictions (Total = 51: 50 States + DC)", fontsize=10.5, color=MUTED, labelpad=10)
 
-    fig.text(
-        0.045,
-        0.03,
-        "Data verified Dec 30, 2026 against official state statutes & health department portals. License: CC BY 4.0 (no commercial logo).",
-        fontsize=9.2,
-        color=MUTED,
-    )
+    add_footer_and_brand(fig, branded)
 
-    plt.subplots_adjust(left=0.31, right=0.95, top=0.81, bottom=0.14)
-    out_path = CHARTS_DIR / "us_body_art_bbp_provider_rules_2026.png"
+    plt.subplots_adjust(left=0.31, right=0.95, top=0.81, bottom=0.15 if branded else 0.14)
+    out_dir = CHARTS_DIR if branded else WIKIMEDIA_DIR
+    out_path = out_dir / "us_body_art_bbp_provider_rules_2026.png"
     fig.savefig(out_path, dpi=200, facecolor=BG)
     plt.close(fig)
     return out_path
 
 
-def save_licensing_models_chart(stats: dict) -> Path:
+def save_licensing_models_chart(stats: dict, branded: bool = True) -> Path:
     models = stats["by_licensing_model"]
     total = stats["total_jurisdictions"]
 
@@ -217,16 +240,11 @@ def save_licensing_models_chart(stats: dict) -> Path:
     )
     ax.set_xlabel("Number of Jurisdictions (Total = 51: 50 States + DC)", fontsize=10.5, color=MUTED, labelpad=10)
 
-    fig.text(
-        0.045,
-        0.03,
-        "Data verified Dec 30, 2026 against official state statutes & health department portals. License: CC BY 4.0 (no commercial logo).",
-        fontsize=9.2,
-        color=MUTED,
-    )
+    add_footer_and_brand(fig, branded)
 
-    plt.subplots_adjust(left=0.31, right=0.95, top=0.81, bottom=0.14)
-    out_path = CHARTS_DIR / "us_body_art_licensing_models_2026.png"
+    plt.subplots_adjust(left=0.31, right=0.95, top=0.81, bottom=0.15 if branded else 0.14)
+    out_dir = CHARTS_DIR if branded else WIKIMEDIA_DIR
+    out_path = out_dir / "us_body_art_licensing_models_2026.png"
     fig.savefig(out_path, dpi=200, facecolor=BG)
     plt.close(fig)
     return out_path
@@ -234,9 +252,15 @@ def save_licensing_models_chart(stats: dict) -> Path:
 
 def main() -> None:
     stats = json.loads(STATS_PATH.read_text(encoding="utf-8"))
-    p1 = save_provider_rules_chart(stats)
-    p2 = save_licensing_models_chart(stats)
-    print(f"Generated:\n- {p1}\n- {p2}")
+    paths = [
+        save_provider_rules_chart(stats, branded=True),
+        save_licensing_models_chart(stats, branded=True),
+        save_provider_rules_chart(stats, branded=False),
+        save_licensing_models_chart(stats, branded=False),
+    ]
+    print("Generated:")
+    for p in paths:
+        print(f"- {p}")
 
 
 if __name__ == "__main__":

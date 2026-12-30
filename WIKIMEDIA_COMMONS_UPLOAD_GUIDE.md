@@ -1,6 +1,6 @@
 # Wikimedia Commons Upload Guide (CC BY 4.0)
 
-Both charts in [`charts/`](./charts/) are **2400×1500 px PNGs**, logo-free, and released under **CC BY 4.0** so they meet Wikimedia Commons' neutral, non-promotional open-license guidelines.
+Both logo-free charts in [`charts/wikimedia/`](./charts/wikimedia/) are **2400×1500 px PNGs**, free of commercial logos/watermarks, and released under **CC BY 4.0** so they meet Wikimedia Commons' neutral, non-promotional open-license guidelines. (The `101Cert`-branded editions for web, guides, and press reuse live separately in [`charts/`](./charts/).)
 
 ## Step 1 — Mint the Permanent Zenodo DOI First (~2 min)
 1. Go to [https://zenodo.org/](https://zenodo.org/) and click **Log in with GitHub**.
@@ -10,7 +10,7 @@ Both charts in [`charts/`](./charts/) are **2400×1500 px PNGs**, logo-free, and
 
 ## Step 2 — Upload Chart 1 to Wikimedia Commons
 - **Upload Wizard:** [https://commons.wikimedia.org/wiki/Special:UploadWizard](https://commons.wikimedia.org/wiki/Special:UploadWizard)
-- **File:** `charts/us_body_art_bbp_provider_rules_2026.png`
+- **File:** `charts/wikimedia/us_body_art_bbp_provider_rules_2026.png`
 - **Title:** `US Body Art Bloodborne Pathogens Provider Rules 2026.png`
 - **License:** Creative Commons Attribution 4.0 International (`CC BY 4.0`)
 - **Author:** `101Cert Compliance Research Team`
@@ -23,7 +23,8 @@ Both charts in [`charts/`](./charts/) are **2400×1500 px PNGs**, logo-free, and
   - `Category:Occupational safety and health`
 
 ## Step 3 — Upload Chart 2 to Wikimedia Commons
-- **File:** `charts/us_body_art_licensing_models_2026.png`
+- **Upload Wizard:** [https://commons.wikimedia.org/wiki/Special:UploadWizard](https://commons.wikimedia.org/wiki/Special:UploadWizard)
+- **File:** `charts/wikimedia/us_body_art_licensing_models_2026.png`
 - **Title:** `US Body Art Licensing Models 2026.png`
 - **License:** Creative Commons Attribution 4.0 International (`CC BY 4.0`)
 - **Author:** `101Cert Compliance Research Team`
