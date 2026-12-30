@@ -5,9 +5,10 @@ type: dataset
 authors:
   - name: "101Cert Compliance Research Team"
     website: "https://101cert.com"
-version: "2026.12.30"
+version: "2026.12.30.1"
 date-released: "2026-12-30"
 license: "CC-BY-4.0"
+doi: "10.5281/zenodo.25781353"
 repository-code: "https://github.com/shravanm18/us-body-art-bbp-regulations"
 url: "https://101cert.com/tools/body-art-legality-checker"
 keywords:

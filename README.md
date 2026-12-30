@@ -1,5 +1,6 @@
 # U.S. Body Art Bloodborne Pathogens & Licensing Regulations (50 States + DC, 2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25781353.svg)](https://doi.org/10.5281/zenodo.25781353)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Jurisdictions](https://img.shields.io/badge/Jurisdictions-50%20States%20%2B%20DC-2A6F68.svg)](./data/us_body_art_bbp_regulations_2026.csv)
 [![Verified](https://img.shields.io/badge/Data%20Verified-2026--12--30-57534E.svg)](#methodology)
@@ -133,9 +134,11 @@ This repository is licensed under **Creative Commons Attribution 4.0 Internation
 ```text
 101Cert Compliance Research Team (2026).
 U.S. Body Art Bloodborne Pathogens & Licensing Regulations (50 States + DC, 2026) [Dataset].
-Version 2026.12.30. GitHub: https://github.com/shravanm18/us-body-art-bbp-regulations
+Version 2026.12.30.1. Zenodo. https://doi.org/10.5281/zenodo.25781353
+Concept DOI (all versions): https://doi.org/10.5281/zenodo.25781352
+GitHub: https://github.com/shravanm18/us-body-art-bbp-regulations
 Companion interactive checker: https://101cert.com/tools/body-art-legality-checker
 License: CC BY 4.0.
 ```
 
-See [`WIKIMEDIA_COMMONS_UPLOAD_GUIDE.md`](./WIKIMEDIA_COMMONS_UPLOAD_GUIDE.md) for Zenodo DOI archiving and Wikimedia Commons upload instructions.
+See [`WIKIMEDIA_COMMONS_UPLOAD_GUIDE.md`](./WIKIMEDIA_COMMONS_UPLOAD_GUIDE.md) for the ready-to-paste Wikimedia Commons upload instructions.
